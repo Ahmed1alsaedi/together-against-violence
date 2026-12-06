@@ -703,13 +703,13 @@ function downloadCard(title,description,signature,caption,number){
 }
 function help(){
   $(hdr("أين أجد الدعم؟")+'<section class="card"><h1 id="screen-focus" tabindex="-1">أين أجد الدعم؟</h1>'+
-    '<p>لستِ وحدكِ، ولستَ وحدك.</p><ul class="contacts" id="support-contacts" tabindex="-1">'+NUMS.map(function(contact){
+    '<p>لستِ وحدكِ، ولستَ وحدك.</p><ul class="contacts">'+NUMS.map(function(contact){
       return '<li><a class="call" href="tel:'+contact[1]+'">'+contact[0]+' <bdi class="num">'+contact[1]+'</bdi></a>'+
         '<p>'+contact[2]+'</p>'+
         (contact[3]?'<a class="support-info" href="'+contact[3]+'">الإدارة العامة للحماية من العنف الأسري وحماية الطفل</a>':"")+'</li>';
     }).join("")+'</ul></section>'+
     '<section class="card"><b>كيف أدعم من تعرضت للعنف؟</b><ul class="l"><li>أستمع إليها دون لوم أو استعجال.</li>'+
-    '<li>أصدّقها وأؤكد لها أن اللوم على من يمارس العنف.</li><li><a href="#support-contacts" onclick="var t=document.getElementById(\'support-contacts\');t.scrollIntoView({behavior:\'smooth\',block:\'start\'});t.focus({preventScroll:true});return false">أعرّفها بجهات الدعم</a> وأحترم قرارها.</li></ul></section>');
+    '<li>أصدّقها وأؤكد لها أن اللوم على من يمارس العنف.</li><li>أوجّهها إلى جهات الدعم.</li></ul></section>');
 }
 var LEARN_TOPICS=[
   ["هل يمكن أن يحدث العنف من دون ضرب؟",
