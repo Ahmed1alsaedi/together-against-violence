@@ -87,6 +87,10 @@ button:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
   padding:16px 18px;border:2px solid var(--line);border-radius:20px;background:var(--card)}
 .share-card img{display:block;width:clamp(120px,26vw,144px);height:auto;flex:none}
 .share-copy{flex:1 1 155px}
+.sims-qr{display:grid;justify-items:center;gap:6px;flex:0 1 170px;text-align:center}
+.sims-qr img{background:#fff}
+.sims-qr p{margin:0;color:var(--mut);font-size:.95rem}
+.sims-qr bdi{font-weight:bold;color:var(--ink)}
 .share-copy h2{margin:0 0 3px;color:var(--ink);font-size:1.23rem}
 .share-copy p{margin:0;color:var(--mut);font-size:1rem}
 .share-copy a{display:inline-flex;align-items:center;min-height:44px;color:var(--pri);font-size:.92rem;font-weight:700}
@@ -790,6 +794,8 @@ $('<div class="menu"><div class="menu-actions"><button class="support-cta" oncli
 '<img src="'+SHARE_QR+'" width="144" height="144" alt="رمز QR لفتح الموقع">'+
 '<div class="share-copy"><h2 id="share-heading">العب على جهازك</h2>'+
 '<p>وجّه الكاميرا على الباركود.</p><a href="'+SHARE_URL+'">رابط الموقع</a>'+
+'</div>'+
+'<div class="sims-qr"><a href="'+SIMS_COUPON.storeUrl+'"><img src="sims-store-qr.png" width="144" height="144" alt="رمز QR لمتجر محمصة سيمز"></a>'+
 '<p>خصم محمصة سيمز: خصم 50 ريال للطلبات التي تتجاوز 100 ريال، كود الخصم <bdi>'+SIMS_COUPON.code+'</bdi></p></div></section>'+
 (played?'<div class="cnt">عدد المشاركات اليوم: '+played+'</div>':'')+'</div>')}
 window.home=home;window.myth=myth;window.spotGame=spotGame;window.scen=scen;window.match=match;window.quickGame=quickGame;window.learn=learn;window.socialWork=socialWork;window.pledge=pledge;window.help=help;window.fs=fs;
